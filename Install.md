@@ -15,3 +15,5 @@ In this runtime environment:
 - File -> New -> Other -> Graphiti Example Diagram
     - you can now open the Graphiti perspective, as soon as eclipse asks for it, or do it by hand
 - Rightclick into the src folder -> New -> Other -> Graphiti Example Diagram -> Select the FRaMEDDiagramType
+
+In case you want to create your custom editor project, have a look at [Plugin Settings](https://github.com/roegnarak/YaTM-Graphiti/wiki/Plugin-Settings)
